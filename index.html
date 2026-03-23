@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista de Tarefas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>📝 Minhas Tarefas</h1>
+        
+        <!-- Área para adicionar nova tarefa -->
+        <div class="form-tarefa">
+            <input type="text" id="inputTarefa" placeholder="Digite uma nova tarefa...">
+            <button id="btnAdicionar">Adicionar</button>
+        </div>
+        
+        <!-- Lista de tarefas -->
+        <ul id="listaTarefas">
+            <!-- As tarefas aparecerão aqui -->
+        </ul>
+        
+        <!-- Contador e botões -->
+        <div class="rodape">
+            <span id="contador">0 tarefas</span>
+            <div class="filtros">
+                <button id="btnTodas" class="ativo">Todas</button>
+                <button id="btnAtivas">Ativas</button>
+                <button id="btnConcluidas">Concluídas</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>

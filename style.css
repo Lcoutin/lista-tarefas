@@ -1,0 +1,112 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body {
+    font: arial, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+     display: flex;
+     justify-content:center;
+     align-items: center;
+     min-height: 100vh;
+
+}
+
+.container {
+    background: white;
+    width: 500px;
+    max-width: 90%;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.form-tarefa {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.input-tarefa {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    font: 16px;
+}
+.btn-adicionar {
+    padding: 10px 20px;
+    background: #667eea;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font: 16px;
+}
+
+.lista-Tarefas {
+    list-style: none;
+    margin-bottom: 20px;
+
+}
+
+li{
+    padding: 12px;
+    background-color: #f9f9f9;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+     border-radius: 5px;
+}
+
+li input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+
+li span {
+    flex: 1;
+}
+
+li button {
+    background: #dc3545;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+li button:hover {
+    background: #c82333;
+}
+
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 15px;
+    border-top: 1px solid #eee;
+}
+
+#contador {
+    font-size: 14px;
+    color: #666;
+}
+
+.filtros button {
+    background: none;
+    border: none;
+    padding: 5px 10px;
+    margin-left: 5px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.filtros button.ativo {
+    background: #667eea;
+    color: white;
+}
